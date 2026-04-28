@@ -56,11 +56,11 @@ This project performs customer segmentation using the K-Means clustering algorit
 
 ### Elbow Method
 
-![img_1.png](img_1.png)
+<img width="975" height="834" alt="image" src="https://github.com/user-attachments/assets/1268c851-81e3-443b-a74e-46f52a2027b3" />
 
 ### Customer Segments
 
-![img.png](img.png)
+<img width="975" height="870" alt="image" src="https://github.com/user-attachments/assets/9e83b37c-3265-490a-8e4e-3c77e2b7d69d" />
 
 ---
 
