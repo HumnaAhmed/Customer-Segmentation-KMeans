@@ -80,5 +80,5 @@ This project performs customer segmentation using the K-Means clustering algorit
 pip install numpy pandas matplotlib seaborn scikit-learn
 ```
 
-Run the notebook or Python file.
+Run the Python file.
 
